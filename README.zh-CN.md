@@ -34,6 +34,7 @@
 | MCP 名称 | 描述 | 状态 | 文档 |
 | :--- | :--- | :--- | :--- |
 | [CloudBase](./mcp/cloudbase/README.md) | 腾讯云开发 CloudBase MCP — AI 模型、登录鉴权、数据库、云函数、云存储、云托管（`npx @cloudbase/cloudbase-mcp`） | ✅ 可用 | [README](./mcp/cloudbase/README.md) |
+| [可灵官方 MCP](./mcp/kling-ai/README.md) | 官方托管的图片与视频生成 MCP。按可灵账号选择 Global 或 China 端点；需要 OAuth 授权，生成会消耗对应地区账号积分。 | ✅ 可用 | [配置与示例](./mcp/kling-ai/README.md) |
 | (待添加) | 更多 MCP 服务器正在开发中... | 🚧 | - |
 
 *(目前仓库正在初始化中，欢迎提交 PR 贡献您推荐的 MCP！)*
