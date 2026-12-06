@@ -36,6 +36,7 @@ In TRAE, configured MCP servers serve as callable **Tools** for the agent. The a
 | MCP Name | Description | Status | Documentation |
 | :--- | :--- | :--- | :--- |
 | [CloudBase](./mcp/cloudbase/README.md) | Tencent CloudBase MCP — AI models, auth, databases, cloud functions, storage, CloudRun (`npx @cloudbase/cloudbase-mcp`) | ✅ Ready | [README](./mcp/cloudbase/README.md) |
+| [SocialMediaScraper](./mcp/socialmediascraper/README.md) | Local four-tool social-research request planner; optional prepaid retrieval defaults off | 🧪 SDK checked; TRAE UI not tested | [Setup and example](./mcp/socialmediascraper/README.md) |
 | (To be added) | More MCP servers are under development... | 🚧 | - |
 
 *(The repository is currently initializing. PRs to contribute your recommended MCPs are welcome!)*
