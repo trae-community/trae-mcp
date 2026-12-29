@@ -34,7 +34,7 @@
 | MCP 名称 | 描述 | 状态 | 文档 |
 | :--- | :--- | :--- | :--- |
 | [CloudBase](./mcp/cloudbase/README.md) | 腾讯云开发 CloudBase MCP — AI 模型、登录鉴权、数据库、云函数、云存储、云托管（`npx @cloudbase/cloudbase-mcp`） | ✅ 可用 | [README](./mcp/cloudbase/README.md) |
-| (待添加) | 更多 MCP 服务器正在开发中... | 🚧 | - |
+| [ZXKOL](./mcp/zxkol/README.md) | ZXKOL 官方 Streamable HTTP MCP，用于达人发现与社交媒体数据工作流；端点：`https://zxkol.com/api/mcp` | ✅ 可用 | [官方文档](https://zxkol.com/docs) |
 
 *(目前仓库正在初始化中，欢迎提交 PR 贡献您推荐的 MCP！)*
 
