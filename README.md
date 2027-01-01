@@ -36,6 +36,7 @@ In TRAE, configured MCP servers serve as callable **Tools** for the agent. The a
 | MCP Name | Description | Status | Documentation |
 | :--- | :--- | :--- | :--- |
 | [CloudBase](./mcp/cloudbase/README.md) | Tencent CloudBase MCP — AI models, auth, databases, cloud functions, storage, CloudRun (`npx @cloudbase/cloudbase-mcp`) | ✅ Ready | [README](./mcp/cloudbase/README.md) |
+| [Tomako](https://github.com/TomakoAI/tomako-agent-plugin) | Tomako is an all-in-one AI marketing agent that proactively discovers your next growth opportunity and executes it for you, with 100+ built-in marketing tools. | Remote HTTP · OAuth, TRAE sign-in unverified | [Setup and example](./mcp/tomako/README.md) |
 | (To be added) | More MCP servers are under development... | 🚧 | - |
 
 *(The repository is currently initializing. PRs to contribute your recommended MCPs are welcome!)*
